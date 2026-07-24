@@ -2,7 +2,7 @@ resource "aws_s3_bucket" "tf_state" {
   bucket = local.state_bucket
 
   lifecycle {
-    prevent_destroy = true
+    prevent_destroy = false
   }
 }
 
